@@ -22,7 +22,8 @@ print("Imaginary part:", x.imag)
 ```
 
 ## Output
-![Program and output screenshot](images/complex_number.png)
+<img width="1100" height="680" alt="complex_number" src="https://github.com/user-attachments/assets/747e5bcf-96b3-4e76-8867-cf0d288e7c51" />
+
 
 ## Result
 Thus, the complex number was created and its real and imaginary parts were displayed successfully.
