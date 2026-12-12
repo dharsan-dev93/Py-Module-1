@@ -15,7 +15,8 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-![Program and output screenshot](images/string_literals.png)
+<img width="1100" height="680" alt="string_literals" src="https://github.com/user-attachments/assets/24db5b54-7f18-4c2d-a99b-9dac99cea75a" />
+
 
 ## Result
 Thus, the entered string was displayed successfully.
