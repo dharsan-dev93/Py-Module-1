@@ -1,14 +1,13 @@
 # Conditional Statements in Python: Even or Odd Checker
 
 ## 🎯 Aim
-To write a Python program to check whether a given number is even or odd using an `if...else` statement.
+To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
 
 ## 🧠 Algorithm
-1. Start the program.
-2. Get a number from the user.
-3. Check whether the remainder when divided by 2 is zero.
-4. If it is zero, print **EVEN**; otherwise, print **ODD**.
-5. Stop the program.
+1. Get a number from the user.
+2. Convert the input to an integer and store it in `number`.
+3. Check whether `number % 2 == 0`.
+4. If the condition is true, print `EVEN`; otherwise, print `ODD`.
 
 ## 🧾 Program
 ```python
@@ -21,13 +20,6 @@ else:
 ```
 
 ## Output
-**Sample input:** `12`
-
-```text
-Enter a number: 12
-EVEN
-```
-
 ![Program and output screenshot](images/even_odd.png)
 
 ## Result
