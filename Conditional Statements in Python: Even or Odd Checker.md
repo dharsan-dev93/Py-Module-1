@@ -20,7 +20,8 @@ else:
 ```
 
 ## Output
-![Program and output screenshot](images/even_odd.png)
+<img width="1100" height="680" alt="even_odd" src="https://github.com/user-attachments/assets/bc450ebd-70a7-4c91-9c0d-fd08cdd5bdfd" />
+
 
 ## Result
 Thus, the Python program to check whether a number is even or odd was executed successfully.
