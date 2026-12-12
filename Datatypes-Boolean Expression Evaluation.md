@@ -24,7 +24,8 @@ print("d:", d)
 ```
 
 ## Output
-![Program and output screenshot](images/boolean_expression.png)
+<img width="1100" height="680" alt="boolean_expression" src="https://github.com/user-attachments/assets/d1e5cb60-e72d-4907-aa56-26631c07f737" />
+
 
 ## Result
 Thus, the boolean and arithmetic expressions were evaluated and the results were displayed successfully.
