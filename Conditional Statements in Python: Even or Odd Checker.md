@@ -14,7 +14,7 @@ a = int(input())
 
 if a % 2 == 0: print("EVEN") else: print("ODD")
 ## Output
-
+<img width="230" height="212" alt="1" src="https://github.com/user-attachments/assets/04aceabe-511c-4148-9e6e-661e82ecf46e" />
 
 ## Result
 Thus, the Python program to check whether a number is even or odd was executed successfully.
