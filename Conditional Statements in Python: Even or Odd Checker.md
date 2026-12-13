@@ -10,15 +10,9 @@ To write a Python program to check whether the given number is **even** or **odd
 4. If the condition is true, print `EVEN`; otherwise, print `ODD`.
 
 ## 🧾 Program
-```python
-number = int(input("Enter a number: "))
+a = int(input())
 
-if number % 2 == 0:
-    print("EVEN")
-else:
-    print("ODD")
-```
-
+if a % 2 == 0: print("EVEN") else: print("ODD")
 ## Output
 
 
