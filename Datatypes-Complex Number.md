@@ -12,6 +12,7 @@ To read two integers, create a complex number using them, and print the complex 
 ## 💻 Program
 a=int(input()) b=int(input()) x=complex(a,b) print(x) print(float(x.real)) print(float(x.imag))
 ## Output
+<img width="300" height="281" alt="4" src="https://github.com/user-attachments/assets/ad10db29-9e43-4a4f-ad25-ca360cc04be7" />
 
 ## Result
 Thus, the complex number was created and its real and imaginary parts were displayed successfully.
