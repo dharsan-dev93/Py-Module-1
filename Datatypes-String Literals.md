@@ -15,7 +15,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-<img width="1100" height="680" alt="string_literals" src="https://github.com/user-attachments/assets/24db5b54-7f18-4c2d-a99b-9dac99cea75a" />
+
 
 
 ## Result
