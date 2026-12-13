@@ -14,6 +14,7 @@ To write a Python program that evaluates and prints the results of boolean and a
 a=0==True b=False==False c=True+True d=False+9 print("a is",a) print("b is",b) print("c:",c) print("d:",d)
 ## Output
 
+<img width="237" height="317" alt="2" src="https://github.com/user-attachments/assets/86ea0569-00bb-4256-b832-de5ea99b9be1" />
 
 
 ## Result
