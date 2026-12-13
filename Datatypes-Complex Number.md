@@ -10,20 +10,8 @@ To read two integers, create a complex number using them, and print the complex 
 4. Print the complex number, its real part, and its imaginary part.
 
 ## 💻 Program
-```python
-a = int(input("Enter real part: "))
-b = int(input("Enter imaginary part: "))
-
-x = complex(a, b)
-
-print("Complex number:", x)
-print("Real part:", x.real)
-print("Imaginary part:", x.imag)
-```
-
+a=int(input()) b=int(input()) x=complex(a,b) print(x) print(float(x.real)) print(float(x.imag))
 ## Output
-
-
 
 ## Result
 Thus, the complex number was created and its real and imaginary parts were displayed successfully.
